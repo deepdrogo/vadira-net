@@ -31,7 +31,7 @@
 
 - [Overview](#-overview)
 - [Key features](#-key-features)
-- [Screenshots](#-screenshots)
+- [Screenshots](#%EF%B8%8F-screenshots)
 - [How it works](#%EF%B8%8F-how-it-works)
 - [Use cases](#-use-cases)
 - [Pricing](#-pricing)
