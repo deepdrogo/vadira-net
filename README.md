@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" width="100%" alt="Vadira — Advanced Ethereum transactions, refined."/>
+<img src="assets/banner.svg" width="100%" alt="Vadira — Paste. Pick. Send. USDT &amp; USDC on Ethereum."/>
 
 <br/>
 
@@ -8,7 +8,7 @@
 
 # Vadira
 
-### Advanced Ethereum transactions, refined.
+### Paste. Pick. Send. USDT & USDC on Ethereum.
 
 <img src="https://img.shields.io/badge/Category-Utilities-c9a855?style=for-the-badge&labelColor=0d0d0d" alt="Category: Utilities"/>
 <img src="https://img.shields.io/badge/Status-Live-ffffff?style=for-the-badge&labelColor=0d0d0d" alt="Status: Live"/>
@@ -42,18 +42,18 @@
 
 ## 🧭 Overview
 
-**VADIRA is a professional, non-custodial Ethereum transaction workspace.** It combines ERC-20 token management, balances, transaction history and precision gas controls in one console, while the signing key remains encrypted under a password known only to the user.
+**VADIRA is a web workspace for sending USDT and USDC on Ethereum Mainnet through a managed sender network.** The current workflow has three fields: recipient address, token and amount. Sender selection, gas settings and RPC configuration are handled by the platform.
 
-Every transfer can use a curated gas preset — slow, recommended, fast or rapid — or a custom Gwei value and gas limit. VADIRA resolves recipients, estimates the fee, tracks the account nonce and broadcasts the signed transaction through several Ethereum nodes and RPC providers so one provider is not a single point of failure.
+Create an account, top up the prepaid USD balance through DrogoPay, then activate **VADIRA Access for $500 / 30 days**. A separate **$0.10 fee is charged when a transfer is broadcast**. The public site states that VADIRA covers network gas.
 
-The current release has **one all-inclusive plan** rather than the previous public/private tier split: **$500 for 30 days**, unlimited transactions and all features included. Create an account without a KYC form, top up the prepaid USD balance in supported cryptocurrency through DrogoPay, and activate instantly after on-chain confirmation. Renewals stack on top of remaining days.
+> **Current public product, checked 7 October 2026.** This showcase reflects the workflow and pricing advertised at [vadira.net](https://vadira.net/). Screenshots are real captures of its public website, including the illustrative dashboard preview. They do not document a signed-in session or a tested transfer. A broadcast status or transaction hash alone does not establish on-chain confirmation.
 
 <table>
 <tr>
-<td align="center" width="25%"><b>Category</b><br/><sub>Utilities</sub></td>
-<td align="center" width="25%"><b>Status</b><br/><sub>Live</sub></td>
-<td align="center" width="25%"><b>Bundle</b><br/><sub>Utilities (−2%)</sub></td>
-<td align="center" width="25%"><b>Pricing</b><br/><sub>$500 / 30 days</sub></td>
+<td align="center" width="25%"><b>Network</b><br/><sub>Ethereum Mainnet</sub></td>
+<td align="center" width="25%"><b>Tokens</b><br/><sub>USDT · USDC</sub></td>
+<td align="center" width="25%"><b>Access</b><br/><sub>$500 / 30 days</sub></td>
+<td align="center" width="25%"><b>Broadcast fee</b><br/><sub>$0.10 per transfer</sub></td>
 </tr>
 </table>
 
@@ -61,59 +61,49 @@ The current release has **one all-inclusive plan** rather than the previous publ
 
 ## ✨ Key features
 
-### ⛽ Precision transaction control
+### 🪙 Paste. Pick. Send.
 
-- **Gas presets and custom Gwei** — slow, recommended, fast, rapid or a value you choose.
-- **Gas-limit control and fee estimate** — review the projected network cost before signing.
-- **Recipient resolution** — work with Ethereum addresses and resolved names where available.
-- **Nonce and confirmation visibility** — see signing context, broadcast result and recent confirmations in the same workspace.
-- **Unlimited transactions** during the active 30-day access period.
+- **Three-field transfer flow**: paste the recipient address, select USDT or USDC, and enter the amount.
+- **Ethereum Mainnet**: the public product lists these two ERC-20 stablecoins as supported transfer tokens.
+- **No user-managed signing-key setup** in the advertised workflow: transfers are routed through VADIRA's own sender network.
 
-### 🔐 Non-custodial key model
+### 🌐 Managed sending and network settings
 
-- **Password-encrypted key vault** — keys are sealed at rest under the user's password.
-- **In-memory signing** — the documented flow decrypts a selected key only for local signing, then broadcasts the signed transaction.
-- **VADIRA does not hold funds or keys** — assets stay under the user's Ethereum accounts.
-- **Security context on every transaction** — selected key, nonce, current gas and estimated fee are visible before broadcast.
+- **Automatic sender routing**, with sender rotation described by the public site.
+- **Centrally managed gas price, gas limit and RPC configuration**.
+- **Network gas covered by VADIRA**, according to the advertised pricing.
 
-### 🌐 Network
+### 🧾 History and account visibility
 
-- **Multiple Ethereum nodes and RPC providers** — failover and routing for reliability and speed.
-- **3,000+ global nodes** included in the current plan.
-- **Real-time gas and network status** — make the speed/cost decision with current conditions visible.
-- **Transaction history and export** — retain an operational record and take it into downstream reporting.
+- **Transfer history** with status, amount, recipient, fee and a direct Etherscan link.
+- **Prepaid USD balance and ledger** for credits and platform charges.
+- **Telegram support** through the Drogoz team.
 
-### 🪙 Tokens, billing & activation
+### 💳 Access and top-ups
 
-- **All ERC-20 tokens** — add custom contracts and track balances in one console.
-- **Automatic balance credit** through DrogoPay after the selected chain confirms.
-- **Supported top-ups** — BTC, ETH, SOL, BNB, TRX, USDT and USDC.
-- **Instant one-click activation** from Billing once the prepaid balance covers the plan.
-- **Early extension without lost days** — each renewal adds another 30 days to the remaining term.
-
-### 🤝 Professional operations
-
-- **Merchant directory** included with the platform.
-- **Dedicated account manager and 24/7 priority support**.
-- **No tiers or add-ons** — the entire feature set is included in VADIRA Access.
+- **One access plan**: $500 for 30 days, paid from the prepaid balance.
+- **Per-broadcast fee**: $0.10 for each transfer broadcast, in addition to access.
+- **DrogoPay crypto top-ups**: the site lists BTC, ETH, SOL, BNB, TRX, USDT and USDC.
+- **Early extension**: added access days stack on the remaining term, as described by the site.
 
 <img src="assets/divider.svg" width="100%" height="4" alt=""/>
 
 ## 🖼️ Screenshots
 
-> Product images from [vadira.net](https://vadira.net/) and the [service page](https://drogoz.network/services/vadira/) on drogoz.network.
+Real browser captures of [vadira.net](https://vadira.net/) taken on **7 October 2026**. The dashboard shown on the landing page is the site's public product illustration; its balances, recipients and transaction examples are not evidence of live account activity. Capture details are recorded in [assets/screenshots.md](assets/screenshots.md).
+
+<p align="center"><img src="assets/vadira-hero.jpg" width="100%" alt="Current VADIRA public landing page: Paste. Pick. Send. USDT and USDC on Ethereum."/><br/><sub>Current public landing page</sub></p>
+
+<p align="center"><img src="assets/vadira-interface.jpg" width="100%" alt="Public dashboard illustration showing token selection, recipient, amount, automatic network settings and a $0.10 transfer fee."/><br/><sub>Public dashboard illustration: token, recipient and amount</sub></p>
 
 <table>
 <tr>
-<td width="50%" align="center"><img src="assets/vadira-hero.png" alt="VADIRA — Advanced Ethereum transactions, refined"/><br/><sub>VADIRA — Advanced Ethereum transactions, refined</sub></td>
-<td width="50%" align="center"><img src="assets/vadira-features.png" alt="The complete platform feature set — gas control, encrypted keys, ERC-20 support, multi-node routing and monitoring"/><br/><sub>The complete platform feature set — gas control, encrypted keys, ERC-20 support, multi-node routing and monitoring</sub></td>
+<td width="50%" align="center"><img src="assets/vadira-how.jpg" alt="Create an account, top up and activate, then paste, pick and send."/><br/><sub>Three-step onboarding</sub></td>
+<td width="50%" align="center"><img src="assets/vadira-features.jpg" alt="Managed sender routing, automatic settings, flat fees and transfer history advertised on VADIRA."/><br/><sub>Current managed sending features</sub></td>
 </tr>
 <tr>
-<td width="50%" align="center"><img src="assets/vadira-how.png" alt="Create an account, top up in crypto, then activate and transact"/><br/><sub>Create an account, top up in crypto, then activate and transact</sub></td>
-<td width="50%" align="center"><img src="assets/vadira-pricing.png" alt="One all-inclusive plan — $500 for 30 days, unlimited transactions and every feature"/><br/><sub>One all-inclusive plan — $500 for 30 days, unlimited transactions and every feature</sub></td>
-</tr>
-<tr>
-<td colspan="2" align="center"><img src="assets/vadira-faq.png" alt="Current answers for plan coverage, payment, custody, activation, extension and refunds"/><br/><sub>Current answers for plan coverage, payment, custody, activation, extension and refunds</sub></td>
+<td width="50%" align="center"><img src="assets/vadira-pricing.jpg" alt="Current advertised pricing: $500 for 30-day access plus $0.10 when a transfer is broadcast."/><br/><sub>Access plan and separate broadcast fee</sub></td>
+<td width="50%" align="center"><img src="assets/vadira-faq.jpg" alt="Current VADIRA FAQ explaining the $0.10 broadcast fee, covered network gas and required access plan."/><br/><sub>Current fee explanation</sub></td>
 </tr>
 </table>
 
@@ -121,22 +111,24 @@ The current release has **one all-inclusive plan** rather than the previous publ
 
 ## ⚙️ How it works
 
-**From account creation to an on-chain ERC-20 confirmation**
+1. **Create an account** at [vadira.net](https://vadira.net/users/register/).
+2. **Top up the prepaid USD balance** using a supported crypto option through DrogoPay.
+3. **Activate 30-day access** from the Billing page once the balance covers the access charge.
+4. **Enter the recipient, choose USDT or USDC, and set the amount**.
+5. **Submit the transfer**. The advertised platform workflow selects a sender and applies managed network settings.
+6. **Review the broadcast result and history**, then use the transaction's Etherscan link to check its on-chain status.
 
 ```mermaid
-%%{init: {'theme': 'dark', 'themeVariables': { 'primaryColor': '#1a1a1a', 'primaryTextColor': '#ffffff', 'primaryBorderColor': '#c9a855', 'lineColor': '#c9a855', 'secondaryColor': '#0d0d0d', 'tertiaryColor': '#0d0d0d', 'clusterBkg': '#0d0d0d', 'clusterBorder': '#404040', 'edgeLabelBackground': '#0d0d0d', 'fontFamily': 'Inter, Segoe UI, sans-serif' } } }%%
 flowchart LR
-    A["1 · Create account<br/>username + strong password · no KYC form"] --> B["2 · Top up balance<br/>BTC · ETH · SOL · BNB · TRX · USDT · USDC"]
-    B --> C["DrogoPay watches the chain<br/>balance auto-credited after confirmation"]
-    C --> D["3 · Activate VADIRA Access<br/>$500 · 30 days · all features"]
-    D --> E["Add encrypted signing key<br/>and ERC-20 token"]
-    E --> F["Choose recipient + amount"]
-    F --> G["Gas preset or custom Gwei<br/>review nonce + estimated fee"]
-    G --> H["Sign in memory"]
-    H --> I{"Multi-node RPC layer<br/>multiple providers · 3,000+ nodes"}
-    I --> J["Ethereum Mainnet"]
-    J -. "broadcast · confirmations · gas status" .-> E
+    A[Create account] --> B[Top up prepaid balance]
+    B --> C[Activate 30-day access]
+    C --> D[Recipient + USDT or USDC + amount]
+    D --> E[Managed sender and network settings]
+    E --> F[Broadcast]
+    F --> G[History and Etherscan status]
 ```
+
+**Broadcast and confirmation are separate stages.** Ethereum confirmation depends on the transaction and network. This repository does not promise guaranteed execution, a confirmation time, or unlimited sending capacity. Review the current terms and account conditions before using the service.
 
 <img src="assets/divider.svg" width="100%" height="4" alt=""/>
 
@@ -144,16 +136,12 @@ flowchart LR
 
 <table>
 <tr>
-<td width="50%" valign="top"><b>👤 Professional operators</b><br/><sub>Manage keys, custom ERC-20 tokens, balances and unlimited transfers from one transaction console.</sub></td>
-<td width="50%" valign="top"><b>🏢 Treasury workflows</b><br/><sub>Select the right signing key, validate the recipient and fee, then retain the result in exportable history.</sub></td>
+<td width="50%" valign="top"><b>🪙 Stablecoin transfer workflow</b><br/><sub>Prepare USDT or USDC transfers using the advertised three-field interface.</sub></td>
+<td width="50%" valign="top"><b>🧾 Transfer review</b><br/><sub>Look up recipient, amount, fee and status, and open the transaction on Etherscan.</sub></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><b>💹 Cost-sensitive transfers</b><br/><sub>Curated gas presets or custom values to balance cost against confirmation time.</sub></td>
-<td width="50%" valign="top"><b>⚡ Time-sensitive transfers</b><br/><sub>Choose fast or rapid gas and route through multiple providers when confirmation speed matters.</sub></td>
-</tr>
-<tr>
-<td width="50%" valign="top"><b>🔑 Self-custody</b><br/><sub>Keep funds under user-controlled Ethereum keys while using the platform for signing and broadcast workflow.</sub></td>
-<td width="50%" valign="top"><b>📊 Audit and reporting</b><br/><sub>Monitor transaction status and export history for reconciliation or operational review.</sub></td>
+<td width="50%" valign="top"><b>⚙️ Simplified configuration</b><br/><sub>Use managed sender selection and network settings without manually choosing gas or RPC values.</sub></td>
+<td width="50%" valign="top"><b>📊 Account reconciliation</b><br/><sub>Review platform credits and charges in the prepaid balance ledger.</sub></td>
 </tr>
 </table>
 
@@ -161,7 +149,15 @@ flowchart LR
 
 ## 💳 Pricing
 
-> **One plan: $500 for 30 days.** VADIRA Access includes unlimited transactions, every ERC-20 token, full gas control, the encrypted key vault, multi-provider RPC access, 3,000+ global nodes, live gas monitoring, transaction history/export, the merchant directory and priority support. Top up with BTC, ETH, SOL, BNB, TRX, USDT or USDC through DrogoPay; activate from the prepaid balance in one click. Extending early adds 30 days to the remaining access period.
+| Item | Advertised charge | When it applies |
+|---|---|---|
+| **VADIRA Access** | **$500 / 30 days** | Activated from the prepaid USD balance |
+| **Transfer fee** | **$0.10 per broadcast** | Charged when a transfer is broadcast |
+| **Ethereum gas** | Covered by VADIRA | As stated on the public pricing page |
+
+The access charge and transfer fees are separate. Early extensions add days to the remaining access period. Top-up options advertised on the site are BTC, ETH, SOL, BNB, TRX, USDT and USDC through DrogoPay.
+
+Pricing above was checked on **7 October 2026**. The live [pricing section](https://vadira.net/#pricing), Billing page and applicable [VADIRA terms](https://vadira.net/legal/terms-of-service/) govern current service conditions. See the [refund policy](https://vadira.net/legal/refund-policy/) before paying.
 
 Vadira is part of the **Utilities** bundle (−2%) — *Core utility tools* — and of **All In One** (−10%) — *Every product, best price*. Take several products together and save more: [Packages & bundles](https://drogoz.network/#packages) · [Pricing & calculator](https://drogoz.network/pricing/).
 
@@ -181,7 +177,7 @@ See Vadira in action before you pay — our agent gets in touch and walks you th
 
 <a href="https://t.me/drogoz"><img src="https://img.shields.io/badge/Request%20a%20free%20demonstration%20on%20Telegram-c9a855?style=for-the-badge&logo=telegram&logoColor=black" alt="Request a demonstration"/></a>
 
-<sub>Registration is handled by our team — get in touch and receive personal access.</sub>
+<sub>Create an account at <a href="https://vadira.net/users/register/">vadira.net</a>, or contact the team to arrange a demonstration.</sub>
 
 </div>
 
@@ -218,3 +214,4 @@ See Vadira in action before you pay — our agent gets in touch and walks you th
   <br/><br/>
   <sub>© 2026 Drogoz Network. All rights reserved. Provided strictly for lawful use — see the <a href="https://drogoz.network/legal/">Legal Center</a>. Each user is solely responsible for how they use the software.</sub>
 </div>
+
